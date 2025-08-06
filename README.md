@@ -6,10 +6,10 @@
 
 ## ✅ Backend (SnapEngine v3)
 - [ ] Finalize API responses for frontend consumption
-- [ ] Freeze DB schema and model changes
+- [x] Freeze DB schema and model changes
 - [ ] Implement Profile Update API
 - [ ] Setup `.env` for production (DB URL, secrets, etc.)
-- [ ] PM2 + Nginx setup on EC2
+- [x] PM2 + Nginx setup on EC2
 - [ ] Deploy final backend code to EC2
 - [ ] Map domain to EC2 instance
 - [ ] Setup SSL via Let's Encrypt (Certbot)
@@ -38,7 +38,7 @@
 
 ## ✅ Infra & Security
 - [ ] Firewall/security setup (UFW / fail2ban)
-- [ ] Auto-restart backend with PM2
+- [x] Auto-restart backend with PM2
 - [ ] SSL setup
 - [ ] Database backups (snapshot or dump cron)
 
